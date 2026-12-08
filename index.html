@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10101b">
+<title>Pricing Table UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="masthead">
+  <h1>PRICING TABLE UI UPGRADE</h1>
+  <p>BASIC VS PREMIUM</p>
+  <small>HTML | CSS | JS</small>
+</header>
+
+<main class="page">
+  <section class="basic-section">
+    <h2>BASIC PRICING</h2>
+    <div class="basic-card">
+      <article class="basic-plan">
+        <div><h3>Basic</h3><p>For personal use</p></div>
+        <div class="basic-price"><strong>$9</strong><small>/mo</small><button type="button" data-plan="Basic">Choose Plan</button></div>
+      </article>
+      <article class="basic-plan">
+        <div><h3>Pro</h3><p>For growing projects</p></div>
+        <div class="basic-price"><strong>$29</strong><small>/mo</small><button type="button" data-plan="Pro">Choose Plan</button></div>
+      </article>
+      <article class="basic-plan">
+        <div><h3>Premium</h3><p>For advanced teams</p></div>
+        <div class="basic-price"><strong>$59</strong><small>/mo</small><button type="button" data-plan="Premium">Choose Plan</button></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="premium-section">
+    <div class="premium-heading">PREMIUM PRICING</div>
+    <div class="billing-toggle" role="group" aria-label="Billing period">
+      <span id="monthlyLabel" class="selected">Monthly</span>
+      <button class="switch" id="billingSwitch" type="button" role="switch" aria-checked="false" aria-label="Toggle yearly billing"><span></span></button>
+      <span id="yearlyLabel">Yearly</span>
+      <span class="save-pill">SAVE 20%</span>
+    </div>
+    <div class="plans-viewport">
+      <div class="plans-track" id="plansTrack">
+        <article class="plan-card starter">
+          <div class="plan-kicker">STARTER</div>
+          <h3>Basic</h3>
+          <p class="plan-description">Everything you need to get started.</p>
+          <div class="price-line"><strong data-month="9" data-year="86">$9</strong><span>/ <span class="period">month</span></span></div>
+          <ul>
+            <li>5 active projects</li>
+            <li>Basic analytics</li>
+            <li>Email support</li>
+            <li>1 team member</li>
+          </ul>
+          <button class="plan-cta" type="button" data-plan="Basic">Get Started</button>
+        </article>
+
+        <article class="plan-card featured">
+          <div class="popular">MOST POPULAR</div>
+          <div class="plan-kicker">BEST VALUE</div>
+          <h3>Pro</h3>
+          <p class="plan-description">More power for your growing business.</p>
+          <div class="price-line"><strong data-month="29" data-year="278">$29</strong><span>/ <span class="period">month</span></span></div>
+          <ul>
+            <li>Unlimited projects</li>
+            <li>Advanced analytics</li>
+            <li>Priority support</li>
+            <li>5 team members</li>
+            <li>Custom integrations</li>
+          </ul>
+          <button class="plan-cta" type="button" data-plan="Pro">Get Started</button>
+        </article>
+
+        <article class="plan-card business">
+          <div class="plan-kicker">BUSINESS</div>
+          <h3>Premium</h3>
+          <p class="plan-description">Complete tools for ambitious teams.</p>
+          <div class="price-line"><strong data-month="59" data-year="566">$59</strong><span>/ <span class="period">month</span></span></div>
+          <ul>
+            <li>Everything in Pro</li>
+            <li>Dedicated manager</li>
+            <li>Advanced security</li>
+            <li>Unlimited team members</li>
+            <li>24/7 priority support</li>
+          </ul>
+          <button class="plan-cta" type="button" data-plan="Premium">Get Started</button>
+        </article>
+      </div>
+    </div>
+    <div class="carousel-dots" aria-label="Pricing card navigation">
+      <button class="dot active" type="button" aria-label="Show Basic plan"></button>
+      <button class="dot" type="button" aria-label="Show Pro plan"></button>
+      <button class="dot" type="button" aria-label="Show Premium plan"></button>
+    </div>
+  </section>
+  <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+</main>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
